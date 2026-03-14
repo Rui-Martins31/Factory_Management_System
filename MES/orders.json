@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Cliente A",
+        "NIF": 123456789,
+        "OrderID": 1,
+        "orders": [{"type": 5, "quantity": 10, "DDate": 3, "Penalty": 50}]
+    },
+    {
+        "name": "Cliente B",
+        "NIF": 987654321,
+        "OrderID": 2,
+        "orders": [{"type": 6, "quantity": 5, "DDate": 2, "Penalty": 60}]
+    },
+    {
+        "name": "Cliente C",
+        "NIF": 555444333,
+        "OrderID": 3,
+        "orders": [{"type": 7, "quantity": 7, "DDate": 4, "Penalty": 45}]
+    }
+]

@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Symbolconfiguration xmlns="http://www.3s-software.com/schemas/Symbolconfiguration.xsd">
+  <Header>
+    <Version>3.5.14.0</Version>
+    <SymbolConfigObject version="4.5.2.0" runtimeid="3.5.20.40" libversion="4.5.0.0" compiler="3.5.20.40" lmm="3.5.20.40" profile="CODESYS V3.5 SP20 Patch 4+" settings="SupportOPCUA, LayoutCalculator=OptimizedClientSideLayoutCalculator" />
+    <ProjectInfo name="IIND_PROJECT-ACTUAL" devicename="Device" appname="Application" />
+  </Header>
+  <TypeList>
+    <TypeSimple name="T_BOOL" size="1" swapsize="0" typeclass="Bool" iecname="BOOL" />
+    <TypeSimple name="T_INT" size="2" swapsize="2" typeclass="Int" iecname="INT" />
+    <TypeSimple name="T_WORD" size="2" swapsize="2" typeclass="Word" iecname="WORD" />
+    <TypeArray name="T_ARRAY__0__10__OF_BOOL" size="11" nativesize="11" typeclass="Array" iecname="ARRAY [0..10] OF BOOL" basetype="T_BOOL">
+      <ArrayDim minrange="0" maxrange="10" />
+    </TypeArray>
+    <TypeArray name="T_ARRAY__0__10__OF_WORD" size="22" nativesize="22" typeclass="Array" iecname="ARRAY [0..10] OF WORD" basetype="T_WORD">
+      <ArrayDim minrange="0" maxrange="10" />
+    </TypeArray>
+    <TypeArray name="T_ARRAY__0__11__OF_BOOL" size="12" nativesize="12" typeclass="Array" iecname="ARRAY [0..11] OF BOOL" basetype="T_BOOL">
+      <ArrayDim minrange="0" maxrange="11" />
+    </TypeArray>
+    <TypeArray name="T_ARRAY__0__11__OF_INT" size="24" nativesize="24" typeclass="Array" iecname="ARRAY [0..11] OF INT" basetype="T_INT">
+      <ArrayDim minrange="0" maxrange="11" />
+    </TypeArray>
+    <TypeArray name="T_ARRAY__0__11__OF_WORD" size="24" nativesize="24" typeclass="Array" iecname="ARRAY [0..11] OF WORD" basetype="T_WORD">
+      <ArrayDim minrange="0" maxrange="11" />
+    </TypeArray>
+    <TypeArray name="T_ARRAY__0__3__OF_WORD" size="8" nativesize="8" typeclass="Array" iecname="ARRAY [0..3] OF WORD" basetype="T_WORD">
+      <ArrayDim minrange="0" maxrange="3" />
+    </TypeArray>
+    <TypeArray name="T_ARRAY__1__6__OF_BOOL" size="6" nativesize="6" typeclass="Array" iecname="ARRAY [1..6] OF BOOL" basetype="T_BOOL">
+      <ArrayDim minrange="1" maxrange="6" />
+    </TypeArray>
+    <TypeArray name="T_ARRAY__1__6__OF_INT" size="12" nativesize="12" typeclass="Array" iecname="ARRAY [1..6] OF INT" basetype="T_INT">
+      <ArrayDim minrange="1" maxrange="6" />
+    </TypeArray>
+  </TypeList>
+  <NodeList>
+    <Node name="Application">
+      <Node name="GVL_ARRAYS">
+        <Node name="AT_IN_SENSORS" type="T_ARRAY__0__10__OF_BOOL" access="ReadWrite" />
+        <Node name="AT_OUT_SENSORS" type="T_ARRAY__0__10__OF_BOOL" access="ReadWrite" />
+        <Node name="AT_WOUT" type="T_ARRAY__0__10__OF_WORD" access="ReadWrite" />
+        <Node name="CIN_WOUT" type="T_ARRAY__0__3__OF_WORD" access="ReadWrite" />
+        <Node name="MACHINE_IS_WORKING" type="T_ARRAY__0__11__OF_BOOL" access="ReadWrite" />
+        <Node name="MbotAlarm" type="T_ARRAY__1__6__OF_BOOL" access="ReadWrite" />
+        <Node name="MbotIsFree" type="T_ARRAY__1__6__OF_BOOL" access="ReadWrite" />
+        <Node name="ROTATE_PLUS" type="T_ARRAY__0__11__OF_INT" access="ReadWrite" />
+        <Node name="T1_Time" type="T_ARRAY__1__6__OF_INT" access="ReadWrite" />
+        <Node name="T2_Time" type="T_ARRAY__1__6__OF_INT" access="ReadWrite" />
+        <Node name="T_TYPE" type="T_ARRAY__0__11__OF_WORD" access="ReadWrite" />
+        <Node name="TOOL_T" type="T_ARRAY__0__11__OF_INT" access="ReadWrite" />
+      </Node>
+    </Node>
+  </NodeList>
+</Symbolconfiguration>

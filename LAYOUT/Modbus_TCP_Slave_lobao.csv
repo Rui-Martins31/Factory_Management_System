@@ -1,0 +1,514 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable;//Parameter name @ counter in device;//Unit;//Description;//IEC address;//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+;Channel 0;;Read Discrete Inputs;%IB0;Modbus_TCP_Slave
+;Channel 0[0];;Read Discrete Inputs;%IB0;Modbus_TCP_Slave
+Cin1_Sensor_0;Bit0;;0x0000;%IX0.0;Modbus_TCP_Slave
+Cin2_Sensor_0;Bit1;;0x0001;%IX0.1;Modbus_TCP_Slave
+Cin3_Sensor_0;Bit2;;0x0002;%IX0.2;Modbus_TCP_Slave
+Cin4_Sensor_0;Bit3;;0x0003;%IX0.3;Modbus_TCP_Slave
+AT1_in0_Sensor_0;Bit4;;0x0004;%IX0.4;Modbus_TCP_Slave
+AT1_in1_Sensor_0;Bit5;;0x0005;%IX0.5;Modbus_TCP_Slave
+AT1_in2_Sensor_0;Bit6;;0x0006;%IX0.6;Modbus_TCP_Slave
+AT1_in3_Sensor_0;Bit7;;0x0007;%IX0.7;Modbus_TCP_Slave
+;Channel 0[1];;Read Discrete Inputs;%IB1;Modbus_TCP_Slave
+AT1_in4_Sensor_0;Bit0@1;;0x0008;%IX1.0;Modbus_TCP_Slave
+AT1_out1_Sensor_0;Bit1@1;;0x0009;%IX1.1;Modbus_TCP_Slave
+AT1_out2_Sensor_0;Bit2@1;;0x000A;%IX1.2;Modbus_TCP_Slave
+AT1_out3_Sensor_0;Bit3@1;;0x000B;%IX1.3;Modbus_TCP_Slave
+AT1_out4_Sensor_0;Bit4@1;;0x000C;%IX1.4;Modbus_TCP_Slave
+AT1_out5_Sensor_0;Bit5@1;;0x000D;%IX1.5;Modbus_TCP_Slave
+AT1_out6_Sensor_0;Bit6@1;;0x000E;%IX1.6;Modbus_TCP_Slave
+AT2_out0_Sensor_0;Bit7@1;;0x000F;%IX1.7;Modbus_TCP_Slave
+;Channel 0[2];;Read Discrete Inputs;%IB2;Modbus_TCP_Slave
+AT2_out1_Sensor_0;Bit0@2;;0x0010;%IX2.0;Modbus_TCP_Slave
+AT2_out2_Sensor_0;Bit1@2;;0x0011;%IX2.1;Modbus_TCP_Slave
+AT2_out3_Sensor_0;Bit2@2;;0x0012;%IX2.2;Modbus_TCP_Slave
+AT2_out4_Sensor_0;Bit3@2;;0x0013;%IX2.3;Modbus_TCP_Slave
+AT2_in1_Sensor_0;Bit4@2;;0x0014;%IX2.4;Modbus_TCP_Slave
+AT2_in2_Sensor_0;Bit5@2;;0x0015;%IX2.5;Modbus_TCP_Slave
+AT2_in3_Sensor_0;Bit6@2;;0x0016;%IX2.6;Modbus_TCP_Slave
+AT2_in4_Sensor_0;Bit7@2;;0x0017;%IX2.7;Modbus_TCP_Slave
+;Channel 0[3];;Read Discrete Inputs;%IB3;Modbus_TCP_Slave
+AT2_in5_Sensor_0;Bit0@3;;0x0018;%IX3.0;Modbus_TCP_Slave
+AT2_in6_Sensor_0;Bit1@3;;0x0019;%IX3.1;Modbus_TCP_Slave
+Cell0_Ctop_Sensor_0;Bit2@3;;0x001A;%IX3.2;Modbus_TCP_Slave
+Cell0_Cmid_Sensor_0;Bit3@3;;0x001B;%IX3.3;Modbus_TCP_Slave
+Cell0_Cbot_Sensor_0;Bit4@3;;0x001C;%IX3.4;Modbus_TCP_Slave
+Cell1_Mtop_Sensor_0;Bit5@3;;0x001D;%IX3.5;Modbus_TCP_Slave
+Cell1_Mtop_Tool_Sensor;Bit6@3;;0x001E;%IX3.6;Modbus_TCP_Slave
+Cell1_Mbot_Y_Minus;Bit7@3;;0x001F;%IX3.7;Modbus_TCP_Slave
+;Channel 0[4];;Read Discrete Inputs;%IB4;Modbus_TCP_Slave
+Cell1_Mbot_Y_Plus;Bit0@4;;0x0020;%IX4.0;Modbus_TCP_Slave
+Cell1_Mbot_Z_Minus;Bit1@4;;0x0021;%IX4.1;Modbus_TCP_Slave
+Cell1_Mbot_Z_Plus;Bit2@4;;0x0022;%IX4.2;Modbus_TCP_Slave
+Cell2_Mtop_Sensor_0;Bit3@4;;0x0023;%IX4.3;Modbus_TCP_Slave
+Cell2_Mtop_Tool_Sensor;Bit4@4;;0x0024;%IX4.4;Modbus_TCP_Slave
+Cell2_Mtop_Y_Minus_Sensor;Bit5@4;;0x0025;%IX4.5;Modbus_TCP_Slave
+Cell2_Mtop_Y_Plus_Sensor;Bit6@4;;0x0026;%IX4.6;Modbus_TCP_Slave
+Cell2_Mtop_Z_Minus_Sensor;Bit7@4;;0x0027;%IX4.7;Modbus_TCP_Slave
+;Channel 0[5];;Read Discrete Inputs;%IB5;Modbus_TCP_Slave
+Cell2_Mtop_Z_Plus_Sensor;Bit0@5;;0x0028;%IX5.0;Modbus_TCP_Slave
+Cell2_Mbot_Sensor_0;Bit1@5;;0x0029;%IX5.1;Modbus_TCP_Slave
+Cell2_Mbot_Tool_Sensor;Bit2@5;;0x002A;%IX5.2;Modbus_TCP_Slave
+Cell2_Mbot_Y_Minus_Sensor;Bit3@5;;0x002B;%IX5.3;Modbus_TCP_Slave
+Cell2_Mbot_Y_Plus_Sensor;Bit4@5;;0x002C;%IX5.4;Modbus_TCP_Slave
+Cell2_Mbot_Z_Minus_Sensor;Bit5@5;;0x002D;%IX5.5;Modbus_TCP_Slave
+Cell2_Mbot_Z_Plus_Sensor;Bit6@5;;0x002E;%IX5.6;Modbus_TCP_Slave
+Cell3_Mtop_Sensor_0;Bit7@5;;0x002F;%IX5.7;Modbus_TCP_Slave
+;Channel 0[6];;Read Discrete Inputs;%IB6;Modbus_TCP_Slave
+Cell3_Mtop_Tool_Sensor;Bit0@6;;0x0030;%IX6.0;Modbus_TCP_Slave
+Cell3_Mtop_Y_Minus_Sensor;Bit1@6;;0x0031;%IX6.1;Modbus_TCP_Slave
+Cell3_Mtop_Y_Plus_Sensor;Bit2@6;;0x0032;%IX6.2;Modbus_TCP_Slave
+Cell3_Mtop_Z_Minus_Sensor;Bit3@6;;0x0033;%IX6.3;Modbus_TCP_Slave
+Cell3_Mtop_Z_Plus_Sensor;Bit4@6;;0x0034;%IX6.4;Modbus_TCP_Slave
+Cell3_Mbot_Sensor_0;Bit5@6;;0x0035;%IX6.5;Modbus_TCP_Slave
+Cell3_Mbot_Tool_Sensor;Bit6@6;;0x0036;%IX6.6;Modbus_TCP_Slave
+Cell3_Mbot_Y_Minus_Sensor;Bit7@6;;0x0037;%IX6.7;Modbus_TCP_Slave
+;Channel 0[7];;Read Discrete Inputs;%IB7;Modbus_TCP_Slave
+Cell3_Mbot_Y_Plus_Sensor;Bit0@7;;0x0038;%IX7.0;Modbus_TCP_Slave
+Cell3_Mbot_Z_Minus_Sensor;Bit1@7;;0x0039;%IX7.1;Modbus_TCP_Slave
+Cell3_Mbot_Z_Plus_Sensor;Bit2@7;;0x003A;%IX7.2;Modbus_TCP_Slave
+Cell4_Mtop_Sensor_0;Bit3@7;;0x003B;%IX7.3;Modbus_TCP_Slave
+Cell4_Mtop_Tool_Sensor;Bit4@7;;0x003C;%IX7.4;Modbus_TCP_Slave
+Cell4_Mtop_Y_Minus_Sensor;Bit5@7;;0x003D;%IX7.5;Modbus_TCP_Slave
+Cell4_Mtop_Y_Plus_Sensor;Bit6@7;;0x003E;%IX7.6;Modbus_TCP_Slave
+Cell4_Mtop_Z_Minus_Sensor;Bit7@7;;0x003F;%IX7.7;Modbus_TCP_Slave
+;Channel 0[8];;Read Discrete Inputs;%IB8;Modbus_TCP_Slave
+Cell4_Mtop_Z_Plus_Sensor;Bit0@8;;0x0040;%IX8.0;Modbus_TCP_Slave
+Cell4_Cmid_Sensor_0;Bit1@8;;0x0041;%IX8.1;Modbus_TCP_Slave
+Cell4_Mbot_Sensor_0;Bit2@8;;0x0042;%IX8.2;Modbus_TCP_Slave
+Cell4_Mbot_Tool_Sensor;Bit3@8;;0x0043;%IX8.3;Modbus_TCP_Slave
+;Bit4@8;;0x0044;%IX8.4;Modbus_TCP_Slave
+;Bit5@8;;0x0045;%IX8.5;Modbus_TCP_Slave
+;Bit6@8;;0x0046;%IX8.6;Modbus_TCP_Slave
+;Bit7@8;;0x0047;%IX8.7;Modbus_TCP_Slave
+;Channel 0[9];;Read Discrete Inputs;%IB9;Modbus_TCP_Slave
+;Bit0@9;;0x0048;%IX9.0;Modbus_TCP_Slave
+;Bit1@9;;0x0049;%IX9.1;Modbus_TCP_Slave
+;Bit2@9;;0x004A;%IX9.2;Modbus_TCP_Slave
+;Bit3@9;;0x004B;%IX9.3;Modbus_TCP_Slave
+;Bit4@9;;0x004C;%IX9.4;Modbus_TCP_Slave
+;Bit5@9;;0x004D;%IX9.5;Modbus_TCP_Slave
+;Bit6@9;;0x004E;%IX9.6;Modbus_TCP_Slave
+;Bit7@9;;0x004F;%IX9.7;Modbus_TCP_Slave
+;Channel 0[10];;Read Discrete Inputs;%IB10;Modbus_TCP_Slave
+;Bit0@10;;0x0050;%IX10.0;Modbus_TCP_Slave
+;Bit1@10;;0x0051;%IX10.1;Modbus_TCP_Slave
+;Bit2@10;;0x0052;%IX10.2;Modbus_TCP_Slave
+;Bit3@10;;0x0053;%IX10.3;Modbus_TCP_Slave
+;Bit4@10;;0x0054;%IX10.4;Modbus_TCP_Slave
+;Bit5@10;;0x0055;%IX10.5;Modbus_TCP_Slave
+;Bit6@10;;0x0056;%IX10.6;Modbus_TCP_Slave
+;Bit7@10;;0x0057;%IX10.7;Modbus_TCP_Slave
+;Channel 0[11];;Read Discrete Inputs;%IB11;Modbus_TCP_Slave
+;Bit0@11;;0x0058;%IX11.0;Modbus_TCP_Slave
+;Bit1@11;;0x0059;%IX11.1;Modbus_TCP_Slave
+;Bit2@11;;0x005A;%IX11.2;Modbus_TCP_Slave
+;Bit3@11;;0x005B;%IX11.3;Modbus_TCP_Slave
+;Bit4@11;;0x005C;%IX11.4;Modbus_TCP_Slave
+;Bit5@11;;0x005D;%IX11.5;Modbus_TCP_Slave
+;Bit6@11;;0x005E;%IX11.6;Modbus_TCP_Slave
+;Bit7@11;;0x005F;%IX11.7;Modbus_TCP_Slave
+;Channel 0[12];;Read Discrete Inputs;%IB12;Modbus_TCP_Slave
+;Bit0@12;;0x0060;%IX12.0;Modbus_TCP_Slave
+;Bit1@12;;0x0061;%IX12.1;Modbus_TCP_Slave
+;Bit2@12;;0x0062;%IX12.2;Modbus_TCP_Slave
+;Bit3@12;;0x0063;%IX12.3;Modbus_TCP_Slave
+;Bit4@12;;0x0064;%IX12.4;Modbus_TCP_Slave
+;Bit5@12;;0x0065;%IX12.5;Modbus_TCP_Slave
+;Bit6@12;;0x0066;%IX12.6;Modbus_TCP_Slave
+;Bit7@12;;0x0067;%IX12.7;Modbus_TCP_Slave
+;Channel 0[13];;Read Discrete Inputs;%IB13;Modbus_TCP_Slave
+;Bit0@13;;0x0068;%IX13.0;Modbus_TCP_Slave
+;Bit1@13;;0x0069;%IX13.1;Modbus_TCP_Slave
+;Bit2@13;;0x006A;%IX13.2;Modbus_TCP_Slave
+;Bit3@13;;0x006B;%IX13.3;Modbus_TCP_Slave
+;Bit4@13;;0x006C;%IX13.4;Modbus_TCP_Slave
+;Bit5@13;;0x006D;%IX13.5;Modbus_TCP_Slave
+;Bit6@13;;0x006E;%IX13.6;Modbus_TCP_Slave
+;Bit7@13;;0x006F;%IX13.7;Modbus_TCP_Slave
+;Channel 0[14];;Read Discrete Inputs;%IB14;Modbus_TCP_Slave
+;Bit0@14;;0x0070;%IX14.0;Modbus_TCP_Slave
+;Bit1@14;;0x0071;%IX14.1;Modbus_TCP_Slave
+;Bit2@14;;0x0072;%IX14.2;Modbus_TCP_Slave
+;Bit3@14;;0x0073;%IX14.3;Modbus_TCP_Slave
+;Bit4@14;;0x0074;%IX14.4;Modbus_TCP_Slave
+;Bit5@14;;0x0075;%IX14.5;Modbus_TCP_Slave
+;Bit6@14;;0x0076;%IX14.6;Modbus_TCP_Slave
+;Bit7@14;;0x0077;%IX14.7;Modbus_TCP_Slave
+;Channel 1;;Write Multiple Coils;%QB0;Modbus_TCP_Slave
+;Channel 1[0];;Write Multiple Coils;%QB0;Modbus_TCP_Slave
+Cin1_Motor_Plus;Bit0@15;;0x0000;%QX0.0;Modbus_TCP_Slave
+Cin1_Motor_Minus;Bit1@15;;0x0001;%QX0.1;Modbus_TCP_Slave
+Cin2_Motor_Plus;Bit2@15;;0x0002;%QX0.2;Modbus_TCP_Slave
+Cin2_Motor_Minus;Bit3@15;;0x0003;%QX0.3;Modbus_TCP_Slave
+Cin3_Motor_Plus;Bit4@15;;0x0004;%QX0.4;Modbus_TCP_Slave
+Cin3_Motor_Minus;Bit5@15;;0x0005;%QX0.5;Modbus_TCP_Slave
+Cin4_Motor_Plus;Bit6@15;;0x0006;%QX0.6;Modbus_TCP_Slave
+Cin4_Motor_Minus;Bit7@15;;0x0007;%QX0.7;Modbus_TCP_Slave
+;Channel 1[1];;Write Multiple Coils;%QB1;Modbus_TCP_Slave
+AT1_in0_Motor_Plus;Bit0@16;;0x0008;%QX1.0;Modbus_TCP_Slave
+AT1_in0_Motor_Minus;Bit1@16;;0x0009;%QX1.1;Modbus_TCP_Slave
+AT1_in0_Warehouse_In;Bit2@16;;0x000A;%QX1.2;Modbus_TCP_Slave
+AT1_in1_Motor_Plus;Bit3@16;;0x000B;%QX1.3;Modbus_TCP_Slave
+AT1_in1_Motor_Minus;Bit4@16;;0x000C;%QX1.4;Modbus_TCP_Slave
+AT1_in1_Warehouse_In;Bit5@16;;0x000D;%QX1.5;Modbus_TCP_Slave
+AT1_in2_Motor_Plus;Bit6@16;;0x000E;%QX1.6;Modbus_TCP_Slave
+AT1_in2_Motor_Minus;Bit7@16;;0x000F;%QX1.7;Modbus_TCP_Slave
+;Channel 1[2];;Write Multiple Coils;%QB2;Modbus_TCP_Slave
+AT1_in2_Warehouse_In;Bit0@17;;0x0010;%QX2.0;Modbus_TCP_Slave
+AT1_in3_Motor_Plus;Bit1@17;;0x0011;%QX2.1;Modbus_TCP_Slave
+AT1_in3_Motor_Minus;Bit2@17;;0x0012;%QX2.2;Modbus_TCP_Slave
+AT1_in3_Warehouse_In;Bit3@17;;0x0013;%QX2.3;Modbus_TCP_Slave
+AT1_in4_Motor_Plus;Bit4@17;;0x0014;%QX2.4;Modbus_TCP_Slave
+AT1_in4_Motor_Minus;Bit5@17;;0x0015;%QX2.5;Modbus_TCP_Slave
+AT1_in4_Warehouse_In;Bit6@17;;0x0016;%QX2.6;Modbus_TCP_Slave
+AT1_out1_Motor_Plus;Bit7@17;;0x0017;%QX2.7;Modbus_TCP_Slave
+;Channel 1[3];;Write Multiple Coils;%QB3;Modbus_TCP_Slave
+AT1_out1_Motor_Minus;Bit0@18;;0x0018;%QX3.0;Modbus_TCP_Slave
+AT1_out2_Motor_Plus;Bit1@18;;0x0019;%QX3.1;Modbus_TCP_Slave
+AT1_out2_Motor_Minus;Bit2@18;;0x001A;%QX3.2;Modbus_TCP_Slave
+AT1_out3_Motor_Plus;Bit3@18;;0x001B;%QX3.3;Modbus_TCP_Slave
+AT1_out3_Motor_Minus;Bit4@18;;0x001C;%QX3.4;Modbus_TCP_Slave
+AT1_out4_Motor_Plus;Bit5@18;;0x001D;%QX3.5;Modbus_TCP_Slave
+AT1_out4_Motor_Minus;Bit6@18;;0x001E;%QX3.6;Modbus_TCP_Slave
+AT1_out5_Motor_Plus;Bit7@18;;0x001F;%QX3.7;Modbus_TCP_Slave
+;Channel 1[4];;Write Multiple Coils;%QB4;Modbus_TCP_Slave
+;Bit0@19;;0x0020;%QX4.0;Modbus_TCP_Slave
+;Bit1@19;;0x0021;%QX4.1;Modbus_TCP_Slave
+;Bit2@19;;0x0022;%QX4.2;Modbus_TCP_Slave
+;Bit3@19;;0x0023;%QX4.3;Modbus_TCP_Slave
+;Bit4@19;;0x0024;%QX4.4;Modbus_TCP_Slave
+;Bit5@19;;0x0025;%QX4.5;Modbus_TCP_Slave
+;Bit6@19;;0x0026;%QX4.6;Modbus_TCP_Slave
+;Bit7@19;;0x0027;%QX4.7;Modbus_TCP_Slave
+;Channel 1[5];;Write Multiple Coils;%QB5;Modbus_TCP_Slave
+;Bit0@20;;0x0028;%QX5.0;Modbus_TCP_Slave
+;Bit1@20;;0x0029;%QX5.1;Modbus_TCP_Slave
+;Bit2@20;;0x002A;%QX5.2;Modbus_TCP_Slave
+;Bit3@20;;0x002B;%QX5.3;Modbus_TCP_Slave
+;Bit4@20;;0x002C;%QX5.4;Modbus_TCP_Slave
+;Bit5@20;;0x002D;%QX5.5;Modbus_TCP_Slave
+;Bit6@20;;0x002E;%QX5.6;Modbus_TCP_Slave
+;Bit7@20;;0x002F;%QX5.7;Modbus_TCP_Slave
+;Channel 1[6];;Write Multiple Coils;%QB6;Modbus_TCP_Slave
+;Bit0@21;;0x0030;%QX6.0;Modbus_TCP_Slave
+;Bit1@21;;0x0031;%QX6.1;Modbus_TCP_Slave
+;Bit2@21;;0x0032;%QX6.2;Modbus_TCP_Slave
+;Bit3@21;;0x0033;%QX6.3;Modbus_TCP_Slave
+;Bit4@21;;0x0034;%QX6.4;Modbus_TCP_Slave
+;Bit5@21;;0x0035;%QX6.5;Modbus_TCP_Slave
+;Bit6@21;;0x0036;%QX6.6;Modbus_TCP_Slave
+;Bit7@21;;0x0037;%QX6.7;Modbus_TCP_Slave
+;Channel 1[7];;Write Multiple Coils;%QB7;Modbus_TCP_Slave
+;Bit0@22;;0x0038;%QX7.0;Modbus_TCP_Slave
+;Bit1@22;;0x0039;%QX7.1;Modbus_TCP_Slave
+;Bit2@22;;0x003A;%QX7.2;Modbus_TCP_Slave
+;Bit3@22;;0x003B;%QX7.3;Modbus_TCP_Slave
+;Bit4@22;;0x003C;%QX7.4;Modbus_TCP_Slave
+;Bit5@22;;0x003D;%QX7.5;Modbus_TCP_Slave
+;Bit6@22;;0x003E;%QX7.6;Modbus_TCP_Slave
+;Bit7@22;;0x003F;%QX7.7;Modbus_TCP_Slave
+;Channel 1[8];;Write Multiple Coils;%QB8;Modbus_TCP_Slave
+;Bit0@23;;0x0040;%QX8.0;Modbus_TCP_Slave
+;Bit1@23;;0x0041;%QX8.1;Modbus_TCP_Slave
+;Bit2@23;;0x0042;%QX8.2;Modbus_TCP_Slave
+;Bit3@23;;0x0043;%QX8.3;Modbus_TCP_Slave
+;Bit4@23;;0x0044;%QX8.4;Modbus_TCP_Slave
+;Bit5@23;;0x0045;%QX8.5;Modbus_TCP_Slave
+;Bit6@23;;0x0046;%QX8.6;Modbus_TCP_Slave
+;Bit7@23;;0x0047;%QX8.7;Modbus_TCP_Slave
+;Channel 1[9];;Write Multiple Coils;%QB9;Modbus_TCP_Slave
+;Bit0@24;;0x0048;%QX9.0;Modbus_TCP_Slave
+;Bit1@24;;0x0049;%QX9.1;Modbus_TCP_Slave
+;Bit2@24;;0x004A;%QX9.2;Modbus_TCP_Slave
+;Bit3@24;;0x004B;%QX9.3;Modbus_TCP_Slave
+;Bit4@24;;0x004C;%QX9.4;Modbus_TCP_Slave
+;Bit5@24;;0x004D;%QX9.5;Modbus_TCP_Slave
+;Bit6@24;;0x004E;%QX9.6;Modbus_TCP_Slave
+;Bit7@24;;0x004F;%QX9.7;Modbus_TCP_Slave
+;Channel 1[10];;Write Multiple Coils;%QB10;Modbus_TCP_Slave
+;Bit0@25;;0x0050;%QX10.0;Modbus_TCP_Slave
+;Bit1@25;;0x0051;%QX10.1;Modbus_TCP_Slave
+;Bit2@25;;0x0052;%QX10.2;Modbus_TCP_Slave
+;Bit3@25;;0x0053;%QX10.3;Modbus_TCP_Slave
+;Bit4@25;;0x0054;%QX10.4;Modbus_TCP_Slave
+;Bit5@25;;0x0055;%QX10.5;Modbus_TCP_Slave
+;Bit6@25;;0x0056;%QX10.6;Modbus_TCP_Slave
+;Bit7@25;;0x0057;%QX10.7;Modbus_TCP_Slave
+;Channel 1[11];;Write Multiple Coils;%QB11;Modbus_TCP_Slave
+;Bit0@26;;0x0058;%QX11.0;Modbus_TCP_Slave
+;Bit1@26;;0x0059;%QX11.1;Modbus_TCP_Slave
+;Bit2@26;;0x005A;%QX11.2;Modbus_TCP_Slave
+;Bit3@26;;0x005B;%QX11.3;Modbus_TCP_Slave
+;Bit4@26;;0x005C;%QX11.4;Modbus_TCP_Slave
+;Bit5@26;;0x005D;%QX11.5;Modbus_TCP_Slave
+;Bit6@26;;0x005E;%QX11.6;Modbus_TCP_Slave
+;Bit7@26;;0x005F;%QX11.7;Modbus_TCP_Slave
+;Channel 1[12];;Write Multiple Coils;%QB12;Modbus_TCP_Slave
+;Bit0@27;;0x0060;%QX12.0;Modbus_TCP_Slave
+;Bit1@27;;0x0061;%QX12.1;Modbus_TCP_Slave
+;Bit2@27;;0x0062;%QX12.2;Modbus_TCP_Slave
+;Bit3@27;;0x0063;%QX12.3;Modbus_TCP_Slave
+;Bit4@27;;0x0064;%QX12.4;Modbus_TCP_Slave
+;Bit5@27;;0x0065;%QX12.5;Modbus_TCP_Slave
+;Bit6@27;;0x0066;%QX12.6;Modbus_TCP_Slave
+;Bit7@27;;0x0067;%QX12.7;Modbus_TCP_Slave
+;Channel 1[13];;Write Multiple Coils;%QB13;Modbus_TCP_Slave
+;Bit0@28;;0x0068;%QX13.0;Modbus_TCP_Slave
+;Bit1@28;;0x0069;%QX13.1;Modbus_TCP_Slave
+;Bit2@28;;0x006A;%QX13.2;Modbus_TCP_Slave
+;Bit3@28;;0x006B;%QX13.3;Modbus_TCP_Slave
+;Bit4@28;;0x006C;%QX13.4;Modbus_TCP_Slave
+;Bit5@28;;0x006D;%QX13.5;Modbus_TCP_Slave
+;Bit6@28;;0x006E;%QX13.6;Modbus_TCP_Slave
+;Bit7@28;;0x006F;%QX13.7;Modbus_TCP_Slave
+;Channel 1[14];;Write Multiple Coils;%QB14;Modbus_TCP_Slave
+;Bit0@29;;0x0070;%QX14.0;Modbus_TCP_Slave
+;Bit1@29;;0x0071;%QX14.1;Modbus_TCP_Slave
+;Bit2@29;;0x0072;%QX14.2;Modbus_TCP_Slave
+;Bit3@29;;0x0073;%QX14.3;Modbus_TCP_Slave
+;Bit4@29;;0x0074;%QX14.4;Modbus_TCP_Slave
+;Bit5@29;;0x0075;%QX14.5;Modbus_TCP_Slave
+;Bit6@29;;0x0076;%QX14.6;Modbus_TCP_Slave
+;Bit7@29;;0x0077;%QX14.7;Modbus_TCP_Slave
+;Channel 2;;Write Multiple Registers;%QW8;Modbus_TCP_Slave
+Cin1_Warehouse_Out;Channel 2[0];;0x0000;%QW8;Modbus_TCP_Slave
+;Bit0@30;;;%QX16.0;Modbus_TCP_Slave
+;Bit1@30;;;%QX16.1;Modbus_TCP_Slave
+;Bit2@30;;;%QX16.2;Modbus_TCP_Slave
+;Bit3@30;;;%QX16.3;Modbus_TCP_Slave
+;Bit4@30;;;%QX16.4;Modbus_TCP_Slave
+;Bit5@30;;;%QX16.5;Modbus_TCP_Slave
+;Bit6@30;;;%QX16.6;Modbus_TCP_Slave
+;Bit7@30;;;%QX16.7;Modbus_TCP_Slave
+;Bit8;;;%QX17.0;Modbus_TCP_Slave
+;Bit9;;;%QX17.1;Modbus_TCP_Slave
+;Bit10;;;%QX17.2;Modbus_TCP_Slave
+;Bit11;;;%QX17.3;Modbus_TCP_Slave
+;Bit12;;;%QX17.4;Modbus_TCP_Slave
+;Bit13;;;%QX17.5;Modbus_TCP_Slave
+;Bit14;;;%QX17.6;Modbus_TCP_Slave
+;Bit15;;;%QX17.7;Modbus_TCP_Slave
+Cin2_Warehouse_Out;Channel 2[1];;0x0001;%QW9;Modbus_TCP_Slave
+;Bit0@31;;;%QX18.0;Modbus_TCP_Slave
+;Bit1@31;;;%QX18.1;Modbus_TCP_Slave
+;Bit2@31;;;%QX18.2;Modbus_TCP_Slave
+;Bit3@31;;;%QX18.3;Modbus_TCP_Slave
+;Bit4@31;;;%QX18.4;Modbus_TCP_Slave
+;Bit5@31;;;%QX18.5;Modbus_TCP_Slave
+;Bit6@31;;;%QX18.6;Modbus_TCP_Slave
+;Bit7@31;;;%QX18.7;Modbus_TCP_Slave
+;Bit8@1;;;%QX19.0;Modbus_TCP_Slave
+;Bit9@1;;;%QX19.1;Modbus_TCP_Slave
+;Bit10@1;;;%QX19.2;Modbus_TCP_Slave
+;Bit11@1;;;%QX19.3;Modbus_TCP_Slave
+;Bit12@1;;;%QX19.4;Modbus_TCP_Slave
+;Bit13@1;;;%QX19.5;Modbus_TCP_Slave
+;Bit14@1;;;%QX19.6;Modbus_TCP_Slave
+;Bit15@1;;;%QX19.7;Modbus_TCP_Slave
+Cin3_Warehouse_Out;Channel 2[2];;0x0002;%QW10;Modbus_TCP_Slave
+;Bit0@32;;;%QX20.0;Modbus_TCP_Slave
+;Bit1@32;;;%QX20.1;Modbus_TCP_Slave
+;Bit2@32;;;%QX20.2;Modbus_TCP_Slave
+;Bit3@32;;;%QX20.3;Modbus_TCP_Slave
+;Bit4@32;;;%QX20.4;Modbus_TCP_Slave
+;Bit5@32;;;%QX20.5;Modbus_TCP_Slave
+;Bit6@32;;;%QX20.6;Modbus_TCP_Slave
+;Bit7@32;;;%QX20.7;Modbus_TCP_Slave
+;Bit8@2;;;%QX21.0;Modbus_TCP_Slave
+;Bit9@2;;;%QX21.1;Modbus_TCP_Slave
+;Bit10@2;;;%QX21.2;Modbus_TCP_Slave
+;Bit11@2;;;%QX21.3;Modbus_TCP_Slave
+;Bit12@2;;;%QX21.4;Modbus_TCP_Slave
+;Bit13@2;;;%QX21.5;Modbus_TCP_Slave
+;Bit14@2;;;%QX21.6;Modbus_TCP_Slave
+;Bit15@2;;;%QX21.7;Modbus_TCP_Slave
+Cin4_Warehouse_Out;Channel 2[3];;0x0003;%QW11;Modbus_TCP_Slave
+;Bit0@33;;;%QX22.0;Modbus_TCP_Slave
+;Bit1@33;;;%QX22.1;Modbus_TCP_Slave
+;Bit2@33;;;%QX22.2;Modbus_TCP_Slave
+;Bit3@33;;;%QX22.3;Modbus_TCP_Slave
+;Bit4@33;;;%QX22.4;Modbus_TCP_Slave
+;Bit5@33;;;%QX22.5;Modbus_TCP_Slave
+;Bit6@33;;;%QX22.6;Modbus_TCP_Slave
+;Bit7@33;;;%QX22.7;Modbus_TCP_Slave
+;Bit8@3;;;%QX23.0;Modbus_TCP_Slave
+;Bit9@3;;;%QX23.1;Modbus_TCP_Slave
+;Bit10@3;;;%QX23.2;Modbus_TCP_Slave
+;Bit11@3;;;%QX23.3;Modbus_TCP_Slave
+;Bit12@3;;;%QX23.4;Modbus_TCP_Slave
+;Bit13@3;;;%QX23.5;Modbus_TCP_Slave
+;Bit14@3;;;%QX23.6;Modbus_TCP_Slave
+;Bit15@3;;;%QX23.7;Modbus_TCP_Slave
+AT1_out1_Warehouse_Out;Channel 2[4];;0x0004;%QW12;Modbus_TCP_Slave
+;Bit0@34;;;%QX24.0;Modbus_TCP_Slave
+;Bit1@34;;;%QX24.1;Modbus_TCP_Slave
+;Bit2@34;;;%QX24.2;Modbus_TCP_Slave
+;Bit3@34;;;%QX24.3;Modbus_TCP_Slave
+;Bit4@34;;;%QX24.4;Modbus_TCP_Slave
+;Bit5@34;;;%QX24.5;Modbus_TCP_Slave
+;Bit6@34;;;%QX24.6;Modbus_TCP_Slave
+;Bit7@34;;;%QX24.7;Modbus_TCP_Slave
+;Bit8@4;;;%QX25.0;Modbus_TCP_Slave
+;Bit9@4;;;%QX25.1;Modbus_TCP_Slave
+;Bit10@4;;;%QX25.2;Modbus_TCP_Slave
+;Bit11@4;;;%QX25.3;Modbus_TCP_Slave
+;Bit12@4;;;%QX25.4;Modbus_TCP_Slave
+;Bit13@4;;;%QX25.5;Modbus_TCP_Slave
+;Bit14@4;;;%QX25.6;Modbus_TCP_Slave
+;Bit15@4;;;%QX25.7;Modbus_TCP_Slave
+AT1_out2_Warehouse_Out;Channel 2[5];;0x0005;%QW13;Modbus_TCP_Slave
+;Bit0@35;;;%QX26.0;Modbus_TCP_Slave
+;Bit1@35;;;%QX26.1;Modbus_TCP_Slave
+;Bit2@35;;;%QX26.2;Modbus_TCP_Slave
+;Bit3@35;;;%QX26.3;Modbus_TCP_Slave
+;Bit4@35;;;%QX26.4;Modbus_TCP_Slave
+;Bit5@35;;;%QX26.5;Modbus_TCP_Slave
+;Bit6@35;;;%QX26.6;Modbus_TCP_Slave
+;Bit7@35;;;%QX26.7;Modbus_TCP_Slave
+;Bit8@5;;;%QX27.0;Modbus_TCP_Slave
+;Bit9@5;;;%QX27.1;Modbus_TCP_Slave
+;Bit10@5;;;%QX27.2;Modbus_TCP_Slave
+;Bit11@5;;;%QX27.3;Modbus_TCP_Slave
+;Bit12@5;;;%QX27.4;Modbus_TCP_Slave
+;Bit13@5;;;%QX27.5;Modbus_TCP_Slave
+;Bit14@5;;;%QX27.6;Modbus_TCP_Slave
+;Bit15@5;;;%QX27.7;Modbus_TCP_Slave
+AT1_out3_Warehouse_Out;Channel 2[6];;0x0006;%QW14;Modbus_TCP_Slave
+;Bit0@36;;;%QX28.0;Modbus_TCP_Slave
+;Bit1@36;;;%QX28.1;Modbus_TCP_Slave
+;Bit2@36;;;%QX28.2;Modbus_TCP_Slave
+;Bit3@36;;;%QX28.3;Modbus_TCP_Slave
+;Bit4@36;;;%QX28.4;Modbus_TCP_Slave
+;Bit5@36;;;%QX28.5;Modbus_TCP_Slave
+;Bit6@36;;;%QX28.6;Modbus_TCP_Slave
+;Bit7@36;;;%QX28.7;Modbus_TCP_Slave
+;Bit8@6;;;%QX29.0;Modbus_TCP_Slave
+;Bit9@6;;;%QX29.1;Modbus_TCP_Slave
+;Bit10@6;;;%QX29.2;Modbus_TCP_Slave
+;Bit11@6;;;%QX29.3;Modbus_TCP_Slave
+;Bit12@6;;;%QX29.4;Modbus_TCP_Slave
+;Bit13@6;;;%QX29.5;Modbus_TCP_Slave
+;Bit14@6;;;%QX29.6;Modbus_TCP_Slave
+;Bit15@6;;;%QX29.7;Modbus_TCP_Slave
+AT1_out4_Warehouse_Out;Channel 2[7];;0x0007;%QW15;Modbus_TCP_Slave
+;Bit0@37;;;%QX30.0;Modbus_TCP_Slave
+;Bit1@37;;;%QX30.1;Modbus_TCP_Slave
+;Bit2@37;;;%QX30.2;Modbus_TCP_Slave
+;Bit3@37;;;%QX30.3;Modbus_TCP_Slave
+;Bit4@37;;;%QX30.4;Modbus_TCP_Slave
+;Bit5@37;;;%QX30.5;Modbus_TCP_Slave
+;Bit6@37;;;%QX30.6;Modbus_TCP_Slave
+;Bit7@37;;;%QX30.7;Modbus_TCP_Slave
+;Bit8@7;;;%QX31.0;Modbus_TCP_Slave
+;Bit9@7;;;%QX31.1;Modbus_TCP_Slave
+;Bit10@7;;;%QX31.2;Modbus_TCP_Slave
+;Bit11@7;;;%QX31.3;Modbus_TCP_Slave
+;Bit12@7;;;%QX31.4;Modbus_TCP_Slave
+;Bit13@7;;;%QX31.5;Modbus_TCP_Slave
+;Bit14@7;;;%QX31.6;Modbus_TCP_Slave
+;Bit15@7;;;%QX31.7;Modbus_TCP_Slave
+AT1_out5_Warehouse_Out;Channel 2[8];;0x0008;%QW16;Modbus_TCP_Slave
+;Bit0@38;;;%QX32.0;Modbus_TCP_Slave
+;Bit1@38;;;%QX32.1;Modbus_TCP_Slave
+;Bit2@38;;;%QX32.2;Modbus_TCP_Slave
+;Bit3@38;;;%QX32.3;Modbus_TCP_Slave
+;Bit4@38;;;%QX32.4;Modbus_TCP_Slave
+;Bit5@38;;;%QX32.5;Modbus_TCP_Slave
+;Bit6@38;;;%QX32.6;Modbus_TCP_Slave
+;Bit7@38;;;%QX32.7;Modbus_TCP_Slave
+;Bit8@8;;;%QX33.0;Modbus_TCP_Slave
+;Bit9@8;;;%QX33.1;Modbus_TCP_Slave
+;Bit10@8;;;%QX33.2;Modbus_TCP_Slave
+;Bit11@8;;;%QX33.3;Modbus_TCP_Slave
+;Bit12@8;;;%QX33.4;Modbus_TCP_Slave
+;Bit13@8;;;%QX33.5;Modbus_TCP_Slave
+;Bit14@8;;;%QX33.6;Modbus_TCP_Slave
+;Bit15@8;;;%QX33.7;Modbus_TCP_Slave
+AT1_out6_Warehouse_Out;Channel 2[9];;0x0009;%QW17;Modbus_TCP_Slave
+;Bit0@39;;;%QX34.0;Modbus_TCP_Slave
+;Bit1@39;;;%QX34.1;Modbus_TCP_Slave
+;Bit2@39;;;%QX34.2;Modbus_TCP_Slave
+;Bit3@39;;;%QX34.3;Modbus_TCP_Slave
+;Bit4@39;;;%QX34.4;Modbus_TCP_Slave
+;Bit5@39;;;%QX34.5;Modbus_TCP_Slave
+;Bit6@39;;;%QX34.6;Modbus_TCP_Slave
+;Bit7@39;;;%QX34.7;Modbus_TCP_Slave
+;Bit8@9;;;%QX35.0;Modbus_TCP_Slave
+;Bit9@9;;;%QX35.1;Modbus_TCP_Slave
+;Bit10@9;;;%QX35.2;Modbus_TCP_Slave
+;Bit11@9;;;%QX35.3;Modbus_TCP_Slave
+;Bit12@9;;;%QX35.4;Modbus_TCP_Slave
+;Bit13@9;;;%QX35.5;Modbus_TCP_Slave
+;Bit14@9;;;%QX35.6;Modbus_TCP_Slave
+;Bit15@9;;;%QX35.7;Modbus_TCP_Slave
+AT2_out0_Warehouse_Out;Channel 2[10];;0x000A;%QW18;Modbus_TCP_Slave
+;Bit0@40;;;%QX36.0;Modbus_TCP_Slave
+;Bit1@40;;;%QX36.1;Modbus_TCP_Slave
+;Bit2@40;;;%QX36.2;Modbus_TCP_Slave
+;Bit3@40;;;%QX36.3;Modbus_TCP_Slave
+;Bit4@40;;;%QX36.4;Modbus_TCP_Slave
+;Bit5@40;;;%QX36.5;Modbus_TCP_Slave
+;Bit6@40;;;%QX36.6;Modbus_TCP_Slave
+;Bit7@40;;;%QX36.7;Modbus_TCP_Slave
+;Bit8@10;;;%QX37.0;Modbus_TCP_Slave
+;Bit9@10;;;%QX37.1;Modbus_TCP_Slave
+;Bit10@10;;;%QX37.2;Modbus_TCP_Slave
+;Bit11@10;;;%QX37.3;Modbus_TCP_Slave
+;Bit12@10;;;%QX37.4;Modbus_TCP_Slave
+;Bit13@10;;;%QX37.5;Modbus_TCP_Slave
+;Bit14@10;;;%QX37.6;Modbus_TCP_Slave
+;Bit15@10;;;%QX37.7;Modbus_TCP_Slave
+AT2_out1_Warehouse_Out;Channel 2[11];;0x000B;%QW19;Modbus_TCP_Slave
+;Bit0@41;;;%QX38.0;Modbus_TCP_Slave
+;Bit1@41;;;%QX38.1;Modbus_TCP_Slave
+;Bit2@41;;;%QX38.2;Modbus_TCP_Slave
+;Bit3@41;;;%QX38.3;Modbus_TCP_Slave
+;Bit4@41;;;%QX38.4;Modbus_TCP_Slave
+;Bit5@41;;;%QX38.5;Modbus_TCP_Slave
+;Bit6@41;;;%QX38.6;Modbus_TCP_Slave
+;Bit7@41;;;%QX38.7;Modbus_TCP_Slave
+;Bit8@11;;;%QX39.0;Modbus_TCP_Slave
+;Bit9@11;;;%QX39.1;Modbus_TCP_Slave
+;Bit10@11;;;%QX39.2;Modbus_TCP_Slave
+;Bit11@11;;;%QX39.3;Modbus_TCP_Slave
+;Bit12@11;;;%QX39.4;Modbus_TCP_Slave
+;Bit13@11;;;%QX39.5;Modbus_TCP_Slave
+;Bit14@11;;;%QX39.6;Modbus_TCP_Slave
+;Bit15@11;;;%QX39.7;Modbus_TCP_Slave
+AT2_out2_Warehouse_Out;Channel 2[12];;0x000C;%QW20;Modbus_TCP_Slave
+;Bit0@42;;;%QX40.0;Modbus_TCP_Slave
+;Bit1@42;;;%QX40.1;Modbus_TCP_Slave
+;Bit2@42;;;%QX40.2;Modbus_TCP_Slave
+;Bit3@42;;;%QX40.3;Modbus_TCP_Slave
+;Bit4@42;;;%QX40.4;Modbus_TCP_Slave
+;Bit5@42;;;%QX40.5;Modbus_TCP_Slave
+;Bit6@42;;;%QX40.6;Modbus_TCP_Slave
+;Bit7@42;;;%QX40.7;Modbus_TCP_Slave
+;Bit8@12;;;%QX41.0;Modbus_TCP_Slave
+;Bit9@12;;;%QX41.1;Modbus_TCP_Slave
+;Bit10@12;;;%QX41.2;Modbus_TCP_Slave
+;Bit11@12;;;%QX41.3;Modbus_TCP_Slave
+;Bit12@12;;;%QX41.4;Modbus_TCP_Slave
+;Bit13@12;;;%QX41.5;Modbus_TCP_Slave
+;Bit14@12;;;%QX41.6;Modbus_TCP_Slave
+;Bit15@12;;;%QX41.7;Modbus_TCP_Slave
+AT2_out3_Warehouse_Out;Channel 2[13];;0x000D;%QW21;Modbus_TCP_Slave
+;Bit0@43;;;%QX42.0;Modbus_TCP_Slave
+;Bit1@43;;;%QX42.1;Modbus_TCP_Slave
+;Bit2@43;;;%QX42.2;Modbus_TCP_Slave
+;Bit3@43;;;%QX42.3;Modbus_TCP_Slave
+;Bit4@43;;;%QX42.4;Modbus_TCP_Slave
+;Bit5@43;;;%QX42.5;Modbus_TCP_Slave
+;Bit6@43;;;%QX42.6;Modbus_TCP_Slave
+;Bit7@43;;;%QX42.7;Modbus_TCP_Slave
+;Bit8@13;;;%QX43.0;Modbus_TCP_Slave
+;Bit9@13;;;%QX43.1;Modbus_TCP_Slave
+;Bit10@13;;;%QX43.2;Modbus_TCP_Slave
+;Bit11@13;;;%QX43.3;Modbus_TCP_Slave
+;Bit12@13;;;%QX43.4;Modbus_TCP_Slave
+;Bit13@13;;;%QX43.5;Modbus_TCP_Slave
+;Bit14@13;;;%QX43.6;Modbus_TCP_Slave
+;Bit15@13;;;%QX43.7;Modbus_TCP_Slave

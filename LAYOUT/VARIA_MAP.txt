@@ -1,0 +1,101 @@
+//Mapped variable,Parameter name @ counter in device,Unit,Description,IEC address,Device name,Mapped variable
+
+// ----------------------------------------------------------------
+// 1) GRUPO: CIN
+//    a) Entradas -> CH_IN_CIN
+Cin1_Sensor_0,Bit0,,0x0000,%IX0.0,Modbus_TCP_Slave
+Cin2_Sensor_0,Bit0,,0x0001,%IX0.1,Modbus_TCP_Slave
+Cin3_Sensor_0,Bit0,,0x0002,%IX0.2,Modbus_TCP_Slave
+Cin4_Sensor_0,Bit0,,0x0003,%IX0.3,Modbus_TCP_Slave
+
+//    b) Saídas -> CH_OUT_CIN
+Cin1_Motor_Plus,Bit0@0x0000,,Motor + (Cin1),%QX0.0,Modbus_TCP_Slave
+Cin1_Motor_Minus,Bit1@0x0001,,Motor - (Cin1),%QX0.1,Modbus_TCP_Slave
+Cin2_Motor_Plus,Bit2@0x0002,,Motor + (Cin2),%QX0.2,Modbus_TCP_Slave
+Cin2_Motor_Minus,Bit3@0x0003,,Motor - (Cin2),%QX0.3,Modbus_TCP_Slave
+Cin3_Motor_Plus,Bit4@0x0004,,Motor + (Cin3),%QX0.4,Modbus_TCP_Slave
+Cin3_Motor_Minus,Bit5@0x0005,,Motor - (Cin3),%QX0.5,Modbus_TCP_Slave
+Cin4_Motor_Plus,Bit6@0x0006,,Motor + (Cin4),%QX0.6,Modbus_TCP_Slave
+Cin4_Motor_Minus,Bit7@0x0007,,Motor - (Cin4),%QX0.7,Modbus_TCP_Slave
+
+//    c) Registradores -> CH_R_CIN
+Cin1_Warehouse_Out,Reg0@0x0000,,Warehouse Out (Cin1),%QW0,CH_R_CIN,Cin1_Warehouse_Out
+Cin2_Warehouse_Out,Reg1@0x0001,,Warehouse Out (Cin2),%QW1,CH_R_CIN,Cin2_Warehouse_Out
+Cin3_Warehouse_Out,Reg2@0x0002,,Warehouse Out (Cin3),%QW2,CH_R_CIN,Cin3_Warehouse_Out
+Cin4_Warehouse_Out,Reg3@0x0003,,Warehouse Out (Cin4),%QW3,CH_R_CIN,Cin4_Warehouse_Out
+
+// ----------------------------------------------------------------
+// 2) GRUPO: AT1
+//    a) Entradas -> CH_IN_AT1
+AT1_in0_Sensor_0,Bit0@0x0000,,Sensor 0 (AT1_in0),%IX0.0,CH_IN_AT1,AT1_in0_Sensor_0
+AT1_in1_Sensor_0,Bit1@0x0001,,Sensor 0 (AT1_in1),%IX0.1,CH_IN_AT1,AT1_in1_Sensor_0
+AT1_in2_Sensor_0,Bit2@0x0002,,Sensor 0 (AT1_in2),%IX0.2,CH_IN_AT1,AT1_in2_Sensor_0
+AT1_in3_Sensor_0,Bit3@0x0003,,Sensor 0 (AT1_in3),%IX0.3,CH_IN_AT1,AT1_in3_Sensor_0
+AT1_in4_Sensor_0,Bit4@0x0004,,Sensor 0 (AT1_in4),%IX0.4,CH_IN_AT1,AT1_in4_Sensor_0
+AT1_out1_Sensor_0,Bit5@0x0005,,Sensor 0 (AT1_out1),%IX0.5,CH_IN_AT1,AT1_out1_Sensor_0
+AT1_out2_Sensor_0,Bit6@0x0006,,Sensor 0 (AT1_out2),%IX0.6,CH_IN_AT1,AT1_out2_Sensor_0
+AT1_out3_Sensor_0,Bit7@0x0007,,Sensor 0 (AT1_out3),%IX0.7,CH_IN_AT1,AT1_out3_Sensor_0
+AT1_out4_Sensor_0,Bit0@0x0008,,Sensor 0 (AT1_out4),%IX1.0,CH_IN_AT1,AT1_out4_Sensor_0
+AT1_out5_Sensor_0,Bit1@0x0009,,Sensor 0 (AT1_out5),%IX1.1,CH_IN_AT1,AT1_out5_Sensor_0
+AT1_out6_Sensor_0,Bit2@0x000A,,Sensor 0 (AT1_out6),%IX1.2,CH_IN_AT1,AT1_out6_Sensor_0
+
+//    b) Saídas -> CH_OUT_AT1
+AT1_in0_Motor_Plus,Bit0@0x0000,,Motor + (AT1_in0),%QX0.0,CH_OUT_AT1,AT1_in0_Motor_Plus
+AT1_in0_Motor_Minus,Bit1@0x0001,,Motor - (AT1_in0),%QX0.1,CH_OUT_AT1,AT1_in0_Motor_Minus
+AT1_in0_Warehouse_In,Bit2@0x0002,,Warehouse In (AT1_in0),%QX0.2,CH_OUT_AT1,AT1_in0_Warehouse_In
+AT1_in1_Motor_Plus,Bit3@0x0003,,Motor + (AT1_in1),%QX0.3,CH_OUT_AT1,AT1_in1_Motor_Plus
+AT1_in1_Motor_Minus,Bit4@0x0004,,Motor - (AT1_in1),%QX0.4,CH_OUT_AT1,AT1_in1_Motor_Minus
+AT1_in1_Warehouse_In,Bit5@0x0005,,Warehouse In (AT1_in1),%QX0.5,CH_OUT_AT1,AT1_in1_Warehouse_In
+AT1_in2_Motor_Plus,Bit6@0x0006,,Motor + (AT1_in2),%QX0.6,CH_OUT_AT1,AT1_in2_Motor_Plus
+AT1_in2_Motor_Minus,Bit7@0x0007,,Motor - (AT1_in2),%QX0.7,CH_OUT_AT1,AT1_in2_Motor_Minus
+AT1_in2_Warehouse_In,Bit0@0x0008,,Warehouse In (AT1_in2),%QX1.0,CH_OUT_AT1,AT1_in2_Warehouse_In
+AT1_in3_Motor_Plus,Bit1@0x0009,,Motor + (AT1_in3),%QX1.1,CH_OUT_AT1,AT1_in3_Motor_Plus
+AT1_in3_Motor_Minus,Bit2@0x000A,,Motor - (AT1_in3),%QX1.2,CH_OUT_AT1,AT1_in3_Motor_Minus
+AT1_in3_Warehouse_In,Bit3@0x000B,,Warehouse In (AT1_in3),%QX1.3,CH_OUT_AT1,AT1_in3_Warehouse_In
+AT1_in4_Motor_Plus,Bit4@0x000C,,Motor + (AT1_in4),%QX1.4,CH_OUT_AT1,AT1_in4_Motor_Plus
+AT1_in4_Motor_Minus,Bit5@0x000D,,Motor - (AT1_in4),%QX1.5,CH_OUT_AT1,AT1_in4_Motor_Minus
+AT1_in4_Warehouse_In,Bit6@0x000E,,Warehouse In (AT1_in4),%QX1.6,CH_OUT_AT1,AT1_in4_Warehouse_In
+AT1_out1_Motor_Plus,Bit7@0x000F,,Motor + (AT1_out1),%QX1.7,CH_OUT_AT1,AT1_out1_Motor_Plus
+AT1_out1_Motor_Minus,Bit0@0x0010,,Motor - (AT1_out1),%QX2.0,CH_OUT_AT1,AT1_out1_Motor_Minus
+AT1_out2_Motor_Plus,Bit1@0x0011,,Motor + (AT1_out2),%QX2.1,CH_OUT_AT1,AT1_out2_Motor_Plus
+AT1_out2_Motor_Minus,Bit2@0x0012,,Motor - (AT1_out2),%QX2.2,CH_OUT_AT1,AT1_out2_Motor_Minus
+AT1_out3_Motor_Plus,Bit3@0x0013,,Motor + (AT1_out3),%QX2.3,CH_OUT_AT1,AT1_out3_Motor_Plus
+AT1_out3_Motor_Minus,Bit4@0x0014,,Motor - (AT1_out3),%QX2.4,CH_OUT_AT1,AT1_out3_Motor_Minus
+AT1_out4_Motor_Plus,Bit5@0x0015,,Motor + (AT1_out4),%QX2.5,CH_OUT_AT1,AT1_out4_Motor_Plus
+AT1_out4_Motor_Minus,Bit6@0x0016,,Motor - (AT1_out4),%QX2.6,CH_OUT_AT1,AT1_out4_Motor_Minus
+AT1_out5_Motor_Plus,Bit7@0x0017,,Motor + (AT1_out5),%QX2.7,CH_OUT_AT1,AT1_out5_Motor_Plus
+AT1_out5_Motor_Minus,Bit0@0x0018,,Motor - (AT1_out5),%QX3.0,CH_OUT_AT1,AT1_out5_Motor_Minus
+AT1_out6_Motor_Plus,Bit1@0x0019,,Motor + (AT1_out6),%QX3.1,CH_OUT_AT1,AT1_out6_Motor_Plus
+AT1_out6_Motor_Minus,Bit2@0x001A,,Motor - (AT1_out6),%QX3.2,CH_OUT_AT1,AT1_out6_Motor_Minus
+
+//    c) Registradores -> CH_R_AT1
+AT1_out1_Warehouse_Out,Reg0@0x0000,,Warehouse Out (AT1_out1),%QW0,CH_R_AT1,AT1_out1_Warehouse_Out
+AT1_out2_Warehouse_Out,Reg1@0x0001,,Warehouse Out (AT1_out2),%QW1,CH_R_AT1,AT1_out2_Warehouse_Out
+AT1_out3_Warehouse_Out,Reg2@0x0002,,Warehouse Out (AT1_out3),%QW2,CH_R_AT1,AT1_out3_Warehouse_Out
+AT1_out4_Warehouse_Out,Reg3@0x0003,,Warehouse Out (AT1_out4),%QW3,CH_R_AT1,AT1_out4_Warehouse_Out
+AT1_out5_Warehouse_Out,Reg4@0x0004,,Warehouse Out (AT1_out5),%QW4,CH_R_AT1,AT1_out5_Warehouse_Out
+AT1_out6_Warehouse_Out,Reg5@0x0005,,Warehouse Out (AT1_out6),%QW5,CH_R_AT1,AT1_out6_Warehouse_Out
+
+// ----------------------------------------------------------------
+// 3) GRUPO: AT2 (mesmo padrão: CH_IN_AT2, CH_OUT_AT2, CH_R_AT2)
+// Exemplo (parcial, inclua todas as variáveis AT2_in1, AT2_in2, etc.):
+
+AT2_out0_Sensor_0,Bit0@0x0000,,Sensor 0 (AT2_out0),%IX0.0,CH_IN_AT2,AT2_out0_Sensor_0
+AT2_out1_Sensor_0,Bit1@0x0001,,Sensor 0 (AT2_out1),%IX0.1,CH_IN_AT2,AT2_out1_Sensor_0
+; ... e assim por diante
+
+// ----------------------------------------------------------------
+// 4) GRUPO: CELL (Cell0, Cell1, Cell2, etc.)
+//    a) CH_IN_CELL – todas as entradas de CellX
+//    b) CH_OUT_CELL – todas as saídas de CellX
+//    c) CH_R_CELL – todos os registradores de CellX (se houver)
+
+// ----------------------------------------------------------------
+// 5) GRUPO: ROLL (Roll1a, Roll1b, etc.)
+//    a) CH_IN_ROLL – entradas
+//    b) CH_OUT_ROLL – saídas (alguns Roll são conveyors com motor)
+//    c) CH_R_ROLL – registradores (se existirem)
+
+// ----------------------------------------------------------------
+// Continue listando todas as variáveis, respeitando o mesmo formato
+// e criando novas linhas para cada variável, até abranger todas.
